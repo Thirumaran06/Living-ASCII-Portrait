@@ -1,0 +1,29 @@
+{
+  "_note": "Pixel coordinates on assets/cutout.png (720x1280). Edit these if you swap the photo.",
+  "eyes": [
+    {
+      "name": "left",
+      "cx": 413,
+      "cy": 541,
+      "rx": 39,
+      "ry": 14,
+      "tilt": 0.08
+    },
+    {
+      "name": "right",
+      "cx": 556,
+      "cy": 551,
+      "rx": 31,
+      "ry": 12,
+      "tilt": 0.05
+    }
+  ],
+  "face": {
+    "cx": 448,
+    "cy": 575,
+    "rx": 150,
+    "ry": 212
+  },
+  "hand": [],
+  "chinY": 790
+}

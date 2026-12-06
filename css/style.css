@@ -1,0 +1,52 @@
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;          /* phones: ignore the collapsing address bar */
+  display: block;
+  background: #000;
+  touch-action: none;      /* finger drag drives the effect */
+  cursor: crosshair;
+}
+
+#replay {
+  position: fixed;
+  top: max(12px, env(safe-area-inset-top));
+  right: 12px;
+  font: 500 12px/1 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  color: rgba(255, 255, 255, .55);
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(255, 255, 255, .14);
+  border-radius: 999px;
+  padding: 8px 12px;
+  cursor: pointer;
+  opacity: .0;
+  transition: opacity .4s, color .2s, background .2s;
+}
+body:hover #replay, #replay:focus-visible { opacity: 1; }
+#replay:hover { color: #fff; background: rgba(255, 255, 255, .14); }
+@media (hover: none) { #replay { opacity: .75; } }
+
+#hint {
+  position: fixed;
+  left: 0; right: 0;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  margin: 0;
+  text-align: center;
+  font: 500 11px/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  letter-spacing: .06em;
+  color: rgba(255, 255, 255, .42);
+  opacity: 0;
+  transition: opacity 1s ease;
+  pointer-events: none;
+}
+#hint.show { opacity: 1; }
